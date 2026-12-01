@@ -19,7 +19,9 @@ AI reads and suggests; tested code makes the call. I publish the misses too: [th
 
 #### Open source
 
-- **[Inspect](https://github.com/UKGovernmentBEIS/inspect_ai)** (UK AI Security Institute's LLM eval framework): optional Docker project name prefix for sandboxes ([#6868](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6868)), SGLang docs fix ([#6866](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6866))
+[![Inspect](https://img.shields.io/github/stars/UKGovernmentBEIS/inspect_ai?label=Inspect&logo=github&style=social)](https://github.com/UKGovernmentBEIS/inspect_ai)
+
+**[Inspect](https://github.com/UKGovernmentBEIS/inspect_ai)**: the UK AI Security Institute's framework for evaluating large language models. I added an optional Docker project name prefix, so sandbox containers no longer carry "inspect" or the task name ([#6868](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6868)), and fixed the SGLang server example in the docs ([#6866](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6866)).
 
 #### Background
 
