@@ -13,8 +13,13 @@ AI reads and suggests; tested code makes the call. I publish the misses too: [th
 | [FollowThrough](https://github.com/avinashgaurav/followthrough) | Tracks promises made on client calls, each tied to an exact quote | In pilot with a sales team |
 | [EOD](https://github.com/avinashgaurav/EOD) | Builds your end-of-day update from files on your Mac | Used daily by 5 people |
 | [PM-OS](https://github.com/avinashgaurav/pm-os) | Templates and AI drafts for PRDs, roadmaps and OKRs | Made-up figures down from 28 to 2 |
+| [factcheck-docs](https://github.com/avinashgaurav/factcheck-docs) | Flags made-up numbers, fake sources and broken dates in AI-written docs | Flagged 19 of 25 drafts an AI judge failed (and 32 of 71 it passed) |
 | [Kokum](https://github.com/avinashgaurav/kokum) | Suggests dishes you can actually cook with what you have | 0/80 wrong ingredients |
 | [Bidline](https://github.com/avinashgaurav/bidline) | Compares supplier quotes; your Claude reads them, code does the maths | 150/150 demo prices exact |
+
+#### Open source
+
+- **[Inspect](https://github.com/UKGovernmentBEIS/inspect_ai)** (UK AI Security Institute's LLM eval framework): optional Docker project name prefix for sandboxes ([#6868](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6868)), SGLang docs fix ([#6866](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6866))
 
 #### Background
 
