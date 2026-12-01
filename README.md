@@ -21,7 +21,7 @@ AI reads and suggests; tested code makes the call. I publish the misses too: [th
 
 [![inspect_ai](https://img.shields.io/github/stars/UKGovernmentBEIS/inspect_ai?label=inspect_ai&logo=github&style=social)](https://github.com/UKGovernmentBEIS/inspect_ai)
 
-UK AI Security Institute's LLM eval framework: sandbox naming ([#6868](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6868)), docs ([#6866](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6866)).
+UK AI Security Institute's LLM eval framework. I added the sandbox Docker name prefix ([#6868](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6868)), and fixed the SGLang docs ([#6866](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6866)).
 
 #### Background
 
