@@ -3,8 +3,6 @@
 ### Human-in-the-loop, for now.
 AI reads and suggests; tested code makes the call. I publish the misses too: [the essay](ESSAY.md).
 
-**Stack:** TypeScript · Python · Next.js · Expo · Claude API · MCP · Supabase · Vercel
-
 #### Projects
 
 | Project | What it does | Tested |
@@ -28,3 +26,5 @@ UK AI Security Institute's LLM eval framework. I added the sandbox Docker name p
 - ZopDev Technologies, Technical PM (2025 to now)
 - Jubilant Motorworks, Associate PM (2024 to 2025)
 - PGDM E-Business, Welingkar · B.E. Computer Science, VTU
+
+**Stack:** TypeScript · Python · Next.js · Expo · Claude API · MCP · Supabase · Vercel
