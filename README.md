@@ -9,13 +9,13 @@ AI reads and suggests; tested code makes the call. I publish the misses too: [th
 
 | Project | What it does | Tested |
 |---|---|---|
-| [Manti](https://github.com/avinashgaurav/manti) | Fact-checks AI-written docs against your notes. [Try it](https://avinashgaurav.github.io/manti/) · [Marketplace](https://github.com/marketplace/actions/manti-fact-check-ai-written-docs) · [npm](https://www.npmjs.com/package/@avinashgaurav/manti) | 93% of 799 planted mistakes; 61% on fresh docs |
-| [ClientLens](https://github.com/avinashgaurav/clientlens) | Sales copilot that fact-checks every pitch against your knowledge base | 0/13 planted false claims reached a doc; 0/5 on new cases |
+| [Manti](https://github.com/avinashgaurav/manti) | Fact-checks AI-written docs against your notes. [Try it](https://avinashgaurav.github.io/manti/) · [Marketplace](https://github.com/marketplace/actions/manti-fact-check-ai-written-docs) · [npm](https://www.npmjs.com/package/@avinashgaurav/manti) | 93% of 799 self-planted mistakes; 61% on fresh docs |
+| [ClientLens](https://github.com/avinashgaurav/clientlens) | Sales copilot that fact-checks every pitch against your knowledge base | 0/13 planted false claims reached a doc; 0 of 5 decks on new cases (1 run) |
 | [FollowThrough](https://github.com/avinashgaurav/followthrough) | Tracks promises made on client calls, each tied to an exact quote | In pilot with a sales team; found 76% of items on new cases |
-| [EOD](https://github.com/avinashgaurav/EOD) | Builds your end-of-day update from files on your Mac | Used daily by 5 people |
-| [PM-OS](https://github.com/avinashgaurav/pm-os) | Templates and AI drafts for PRDs, roadmaps and OKRs | Made-up figures down from 28 to 2; 5 in 30 docs on new cases |
-| [Kokum](https://github.com/avinashgaurav/kokum) | Suggests dishes you can actually cook with what you have | 0/80 wrong ingredients |
-| [Bidline](https://github.com/avinashgaurav/bidline) | Compares supplier quotes; your Claude reads them, code does the maths | 150/150 demo prices exact |
+| [EOD](https://github.com/avinashgaurav/EOD) | Builds your end-of-day update from files on your Mac | Used daily by 5 people; 0 of 10 new days claimed more than happened |
+| [PM-OS](https://github.com/avinashgaurav/pm-os) | Templates and AI drafts for PRDs, roadmaps and OKRs | Made-up figures down from 28 to 2; 5 made-up figures across 30 docs on new cases |
+| [Kokum](https://github.com/avinashgaurav/kokum) | Suggests dishes you can actually cook with what you have | 0/80 wrong ingredients (tuned on those 80); 0 of 11 look-alikes matched on new cases |
+| [Bidline](https://github.com/avinashgaurav/bidline) | Compares supplier quotes; your Claude reads them, code does the maths | Calculator matches a reference on 150/150 demo cells |
 
 #### Open source
 
