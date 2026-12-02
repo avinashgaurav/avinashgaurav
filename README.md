@@ -9,7 +9,7 @@ AI reads and suggests; tested code makes the call. I publish the misses too: [th
 
 | Project | What it does | Tested |
 |---|---|---|
-| [Manti](https://github.com/avinashgaurav/manti) | Fact-checks AI-written docs: 14 checks, a scorecard and one-click fixes. [Try it](https://avinashgaurav.github.io/manti/) | Flagged 19 of 25 drafts an AI judge failed (and 32 of 71 it passed) |
+| [Manti](https://github.com/avinashgaurav/manti) | Fact-checks AI-written docs against your notes: 25 checks and one-click fixes. On the [GitHub Marketplace](https://github.com/marketplace/actions/manti-fact-check-ai-written-docs) and [npm](https://www.npmjs.com/package/@avinashgaurav/manti). [Try it](https://avinashgaurav.github.io/manti/) | 93% of 799 planted mistakes; 61% on fresh ChatGPT and Gemini docs before tuning |
 | [ClientLens](https://github.com/avinashgaurav/clientlens) | Sales copilot that fact-checks every pitch against your knowledge base | 0/13 planted false claims reached a doc |
 | [FollowThrough](https://github.com/avinashgaurav/followthrough) | Tracks promises made on client calls, each tied to an exact quote | In pilot with a sales team |
 | [EOD](https://github.com/avinashgaurav/EOD) | Builds your end-of-day update from files on your Mac | Used daily by 5 people |
