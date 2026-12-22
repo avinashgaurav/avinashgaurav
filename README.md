@@ -8,6 +8,7 @@ AI reads and suggests; tested code makes the call. I publish the misses too: [th
 | Project | What it does | Tested |
 |---|---|---|
 | [Manti](https://github.com/avinashgaurav/manti) | Fact-checks AI-written docs against your notes. [Try it](https://avinashgaurav.github.io/manti/) · [Marketplace](https://github.com/marketplace/actions/manti-fact-check-ai-written-docs) · [npm](https://www.npmjs.com/package/@avinashgaurav/manti) | 93% of 799 self-planted mistakes; 61% on fresh docs |
+| [taintwall](https://github.com/avinashgaurav/taintwall) | Safety layer between an AI agent and its tools: once it reads an email or web page, risky actions wait for your OK. [npm](https://www.npmjs.com/package/taintwall) | On AgentDojo, with a scripted agent that obeys every attack: the attacker's action ran 0/609 times with it, 609/609 without; ~1 approval per task with a perfect approver. No real-model result yet |
 | [ClientLens](https://github.com/avinashgaurav/clientlens) | Sales copilot that fact-checks every pitch against your knowledge base | 0/13 planted false claims reached a doc; 0 of 5 decks on new cases (1 run) |
 | [FollowThrough](https://github.com/avinashgaurav/followthrough) | Tracks promises made on client calls, each tied to an exact quote | In pilot with a sales team; found 76% of items on new cases |
 | [EOD](https://github.com/avinashgaurav/EOD) | Builds your end-of-day update from files on your Mac | Used daily by 5 people; 0 of 10 new days claimed more than happened |
