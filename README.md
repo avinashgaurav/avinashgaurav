@@ -20,13 +20,15 @@ AI reads and suggests; tested code makes the call. I publish the misses too: [th
 
 [![inspect_ai](https://img.shields.io/github/stars/UKGovernmentBEIS/inspect_ai?label=inspect_ai&logo=github&style=social)](https://github.com/UKGovernmentBEIS/inspect_ai)
 
-UK AI Security Institute's LLM eval framework. I added the sandbox Docker name prefix ([#6868](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6868)), and fixed the SGLang docs ([#6866](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6866)).
+**UK AI Security Institute's LLM eval framework.** Added an optional Docker project-name prefix for sandboxes ([#6868](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6868)) and fixed the SGLang server example in the docs ([#6866](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6866)).
 
-[claude-code-templates](https://github.com/davila7/claude-code-templates): fixed session analytics that counted a conversation's tokens once per message instead of once per session ([#1822](https://github.com/davila7/claude-code-templates/pull/1822)).
+[![claude-code-templates](https://img.shields.io/github/stars/davila7/claude-code-templates?label=claude-code-templates&logo=github&style=social)](https://github.com/davila7/claude-code-templates)
+
+**Registry and CLI for Claude Code components.** Fixed session analytics that counted a conversation's tokens once per message instead of once per session ([#1822](https://github.com/davila7/claude-code-templates/pull/1822)).
 
 [![awesome-ai-security-tools](https://img.shields.io/github/stars/scadastrangelove/awesome-ai-security-tools?label=awesome-ai-security-tools&logo=github&style=social)](https://github.com/scadastrangelove/awesome-ai-security-tools)
 
-Curated list of AI security tools. taintwall was reviewed and added to its watchlist ([#452](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/452)).
+**Curated list of AI security tools.** taintwall was reviewed and added to its watchlist ([#452](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/452)).
 
 #### Background
 
