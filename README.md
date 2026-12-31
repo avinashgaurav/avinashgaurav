@@ -13,7 +13,7 @@ Technical PM at ZopDev (B2B SaaS and cloud FinOps). I build the AI tools I spec:
 - **[Manti](https://github.com/avinashgaurav/manti)**: fact-checks AI-written docs against your notes.<br>
   [![npm](https://img.shields.io/npm/v/%40avinashgaurav%2Fmanti?label=npm&color=cb3837)](https://www.npmjs.com/package/@avinashgaurav/manti) [![GitHub Marketplace](https://img.shields.io/badge/GitHub-Marketplace-2da44e?logo=github)](https://github.com/marketplace/actions/manti-fact-check-ai-written-docs) [![Try it](https://img.shields.io/badge/try_it-live-0e8a16)](https://avinashgaurav.github.io/manti/)<br>
   *Tested:* caught 93% of 799 self-planted mistakes; 61% on fresh docs.
-- **[indian-pii-bench](https://github.com/avinashgaurav/indian-pii-bench)**: tests how well privacy tools find and hide Indian personal data such as Aadhaar, PAN and UPI IDs, on 840 made-up messages.<br>
+- **[indian-pii-bench](https://github.com/avinashgaurav/indian-pii-bench)**: tests how well privacy tools find and hide Indian personal data such as Aadhaar, PAN and UPI IDs, on 5,658 made-up messages.<br>
   [![Dataset on Hugging Face](https://img.shields.io/badge/Hugging_Face-dataset-ffd21e?logo=huggingface)](https://huggingface.co/datasets/avinashgaurav/indian-pii-bench)
 
 ### Sales and procurement
