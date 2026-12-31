@@ -1,4 +1,4 @@
-[Portfolio](https://avinash-portfolio-six-puce.vercel.app/hi/github) · [LinkedIn](https://www.linkedin.com/in/avinashgaurav) · [Substack](https://avigaurav.substack.com)
+[Portfolio](https://avinashgaurav.com/hi/github) · [LinkedIn](https://www.linkedin.com/in/avinashgaurav) · [Substack](https://avigaurav.substack.com)
 
 ### Human-in-the-loop, for now.
 Technical PM at ZopDev (B2B SaaS and cloud FinOps). I build the AI tools I spec: AI reads and suggests; tested code makes the call. I publish the misses too: [the essay](ESSAY.md).
@@ -44,7 +44,7 @@ Merged pull requests to other people's open source projects.
 | Project | Stars | Type | Merged | What I did |
 |---|---|---|---|---|
 | [**inspect_ai**](https://github.com/UKGovernmentBEIS/inspect_ai)<br>UK AI Security Institute | [![stars](https://img.shields.io/github/stars/UKGovernmentBEIS/inspect_ai?style=flat&label=%E2%98%85&color=555555)](https://github.com/UKGovernmentBEIS/inspect_ai) | Code + docs | [![PR #6868](https://img.shields.io/badge/PR_%236868-merged-8957e5?logo=github)](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6868) [![PR #6866](https://img.shields.io/badge/PR_%236866-merged-8957e5?logo=github)](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6866) | Added an optional name prefix that keeps "inspect" and the task name out of sandbox containers. Fixed the SGLang docs example. |
-| [**claude-code-templates**](https://github.com/davila7/claude-code-templates)<br>davila7 | [![stars](https://img.shields.io/github/stars/davila7/claude-code-templates?style=flat&label=%E2%98%85&color=555555)](https://github.com/davila7/claude-code-templates) | Code fix | [![PR #1822](https://img.shields.io/badge/PR_%231822-merged-8957e5?logo=github)](https://github.com/davila7/claude-code-templates/pull/1822) | Fixed analytics that counted each conversation's tokens once per message, which inflated totals. |
+| [**claude-code-templates**](https://github.com/davila7/claude-code-templates)<br>davila7 | [![stars](https://img.shields.io/github/stars/davila7/claude-code-templates?style=flat&label=%E2%98%85&color=555555)](https://github.com/davila7/claude-code-templates) | Code fix | [![PR #1822](https://img.shields.io/badge/PR_%231822-merged-8957e5?logo=github)](https://github.com/davila7/claude-code-templates/pull/1822) | Fixed session analytics that could show zero tokens because of wrong field names, plus a second bug that would have counted each conversation's tokens once per message. |
 
 ## Background
 
