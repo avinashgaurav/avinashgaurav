@@ -1,4 +1,4 @@
-[Portfolio](https://avinash-portfolio-six-puce.vercel.app/hi/github) · [LinkedIn](https://www.linkedin.com/in/avinashgaurav) · [Substack](https://avigaurav.substack.com)
+[Portfolio](https://avinashgaurav.com/hi/github) · [LinkedIn](https://www.linkedin.com/in/avinashgaurav) · [Substack](https://avigaurav.substack.com)
 
 ### Human-in-the-loop, for now.
 Technical PM at ZopDev (B2B SaaS and cloud FinOps). I build the AI tools I spec: AI reads and suggests; tested code makes the call. I publish the misses too: [the essay](ESSAY.md).
@@ -13,7 +13,7 @@ Technical PM at ZopDev (B2B SaaS and cloud FinOps). I build the AI tools I spec:
 - **[Manti](https://github.com/avinashgaurav/manti)**: fact-checks AI-written docs against your notes.<br>
   [![npm](https://img.shields.io/npm/v/%40avinashgaurav%2Fmanti?label=npm&color=cb3837)](https://www.npmjs.com/package/@avinashgaurav/manti) [![GitHub Marketplace](https://img.shields.io/badge/GitHub-Marketplace-2da44e?logo=github)](https://github.com/marketplace/actions/manti-fact-check-ai-written-docs) [![Try it](https://img.shields.io/badge/try_it-live-0e8a16)](https://avinashgaurav.github.io/manti/)<br>
   *Tested:* caught 93% of 799 self-planted mistakes; 61% on fresh docs.
-- **[indian-pii-bench](https://github.com/avinashgaurav/indian-pii-bench)**: tests how well privacy tools find and hide Indian personal data such as Aadhaar, PAN and UPI IDs, on 840 made-up messages.<br>
+- **[indian-pii-bench](https://github.com/avinashgaurav/indian-pii-bench)**: tests how well privacy tools find and hide Indian personal data such as Aadhaar, PAN and UPI IDs, on 5,658 made-up messages.<br>
   [![Dataset on Hugging Face](https://img.shields.io/badge/Hugging_Face-dataset-ffd21e?logo=huggingface)](https://huggingface.co/datasets/avinashgaurav/indian-pii-bench)
 
 ### Sales and procurement
@@ -44,7 +44,7 @@ Merged pull requests to other people's open source projects.
 | Project | Stars | Type | Merged | What I did |
 |---|---|---|---|---|
 | [**inspect_ai**](https://github.com/UKGovernmentBEIS/inspect_ai)<br>UK AI Security Institute | [![stars](https://img.shields.io/github/stars/UKGovernmentBEIS/inspect_ai?style=flat&label=%E2%98%85&color=555555)](https://github.com/UKGovernmentBEIS/inspect_ai) | Code + docs | [![PR #6868](https://img.shields.io/badge/PR_%236868-merged-8957e5?logo=github)](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6868) [![PR #6866](https://img.shields.io/badge/PR_%236866-merged-8957e5?logo=github)](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6866) | Added an optional name prefix that keeps "inspect" and the task name out of sandbox containers. Fixed the SGLang docs example. |
-| [**claude-code-templates**](https://github.com/davila7/claude-code-templates)<br>davila7 | [![stars](https://img.shields.io/github/stars/davila7/claude-code-templates?style=flat&label=%E2%98%85&color=555555)](https://github.com/davila7/claude-code-templates) | Code fix | [![PR #1822](https://img.shields.io/badge/PR_%231822-merged-8957e5?logo=github)](https://github.com/davila7/claude-code-templates/pull/1822) | Fixed analytics that counted each conversation's tokens once per message, which inflated totals. |
+| [**claude-code-templates**](https://github.com/davila7/claude-code-templates)<br>davila7 | [![stars](https://img.shields.io/github/stars/davila7/claude-code-templates?style=flat&label=%E2%98%85&color=555555)](https://github.com/davila7/claude-code-templates) | Code fix | [![PR #1822](https://img.shields.io/badge/PR_%231822-merged-8957e5?logo=github)](https://github.com/davila7/claude-code-templates/pull/1822) | Fixed session analytics that could show zero tokens because of wrong field names, plus a second bug that would have counted each conversation's tokens once per message. |
 
 ## Background
 
